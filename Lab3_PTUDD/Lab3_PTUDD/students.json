@@ -1,0 +1,16 @@
+﻿{
+  "sinhvien": [
+    {
+      "MSSV": "2312764",
+      "HoVaTenLot": "Nguyễn Khiêm",
+      "Ten": "Thuận",
+      "NgaySinh": "2004-03-15T00:00:00",
+      "Lop": "CTK47A",
+      "SoCMND": 123456789,
+      "SoDT": 912345678,
+      "DiaChi": "123 Nguyễn Văn Linh",
+      "GioiTinh": true,
+      "MonDanhKy": [ "Toán", "Lý", "Hóa" ]
+    }
+  ]
+}

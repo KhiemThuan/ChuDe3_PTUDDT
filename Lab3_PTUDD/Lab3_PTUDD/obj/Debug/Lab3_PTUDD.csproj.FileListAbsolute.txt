@@ -1,0 +1,18 @@
+Z:\Lab3_PTUDD\Lab3_PTUDD\bin\Debug\Lab3_PTUDD.exe.config
+Z:\Lab3_PTUDD\Lab3_PTUDD\bin\Debug\Lab3_PTUDD.exe
+Z:\Lab3_PTUDD\Lab3_PTUDD\bin\Debug\Lab3_PTUDD.pdb
+Z:\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.csproj.AssemblyReference.cache
+Z:\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.Properties.Resources.resources
+Z:\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.csproj.GenerateResource.cache
+Z:\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.csproj.CoreCompileInputs.cache
+Z:\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.exe
+Z:\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.pdb
+Z:\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.frmSinhVien.resources
+D:\Đại Học Đà Lạt\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.csproj.AssemblyReference.cache
+D:\Đại Học Đà Lạt\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.exe.config
+D:\Đại Học Đà Lạt\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.frmSinhVien.resources
+D:\Đại Học Đà Lạt\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.Properties.Resources.resources
+D:\Đại Học Đà Lạt\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.csproj.GenerateResource.cache
+D:\Đại Học Đà Lạt\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.csproj.CoreCompileInputs.cache
+D:\Đại Học Đà Lạt\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.exe
+D:\Đại Học Đà Lạt\Lab3_PTUDD\Lab3_PTUDD\obj\Debug\Lab3_PTUDD.pdb

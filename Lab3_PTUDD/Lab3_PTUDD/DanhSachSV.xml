@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<DanhSachSinhVien>
+	<SinhVien>
+		<MSSV>2312764</MSSV>
+		<HoVaTenLot>Nguyễn Khiêm</HoVaTenLot>
+		<Ten>Thuận</Ten>
+		<NgaySinh>15/03/2004</NgaySinh>
+		<Lop>CTK47A</Lop>
+		<SoCMND>123456789</SoCMND>
+		<SoDT>912345678</SoDT>
+		<DiaChi>123 Nguyễn Văn Linh</DiaChi>
+		<GioiTinh>true</GioiTinh>
+		<MonDanhKy>Toán,Lý,Hóa</MonDanhKy>
+	</SinhVien>
+</DanhSachSinhVien>
